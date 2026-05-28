@@ -8,6 +8,8 @@ AI order approval workflow demo for testing portfolios. The app includes a FastA
 
 All demo accounts use the password `password123`.
 
+For a step-by-step beginner guide, see [USER_MANUAL.md](USER_MANUAL.md).
+
 | Role | Username |
 | --- | --- |
 | Enterprise user | `enterprise_user` |
