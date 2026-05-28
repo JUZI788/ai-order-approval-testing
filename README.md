@@ -1,5 +1,7 @@
 # AI Order Approval Testing Platform
 
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/JUZI788/ai-order-approval-testing)
+
 AI order approval workflow demo for testing portfolios. The app includes a FastAPI backend, SQLite persistence, role-based approval flows, AI mock summary/suggestion/risk generation, and a static frontend served by the backend in production.
 
 ## Demo Accounts
